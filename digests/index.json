@@ -174,5 +174,10 @@
     "date": "2026-11-28",
     "headline": "Google accélère les Transformers 3x ; DOMPurify high ; rumeur Claude saboteur",
     "count": 4
+  },
+  {
+    "date": "2026-11-29",
+    "headline": "GGUF piégés sur HF (2 400 victimes) + MAJ dossier Claude Code sabotage",
+    "count": 2
   }
 ]
