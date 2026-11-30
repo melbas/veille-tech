@@ -179,5 +179,10 @@
     "date": "2026-11-29",
     "headline": "GGUF piégés sur HF (2 400 victimes) + MAJ dossier Claude Code sabotage",
     "count": 2
+  },
+  {
+    "date": "2026-11-30",
+    "headline": "Floodgates: décodage LLM 7,5x plus rapide + fuite OAuth MCP SDK (High)",
+    "count": 2
   }
 ]
