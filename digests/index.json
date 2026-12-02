@@ -189,5 +189,10 @@
     "date": "2026-12-01",
     "headline": "Anthropic publie son paper PQC : rumeur RSA résolue, aucun danger pratique — CVE React Rou",
     "count": 3
+  },
+  {
+    "date": "2026-12-02",
+    "headline": "node-tar 8.0.0 : 9 advisories dont RCE npm Windows ; age passe aux clés post-quantiques",
+    "count": 6
   }
 ]
