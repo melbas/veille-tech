@@ -194,5 +194,10 @@
     "date": "2026-12-02",
     "headline": "node-tar 8.0.0 : 9 advisories dont RCE npm Windows ; age passe aux clés post-quantiques",
     "count": 6
+  },
+  {
+    "date": "2026-12-03",
+    "headline": "WireGuard v2 post-quantique annoncé — la NSA pousse la PQC immédiate (melvpn concerné)",
+    "count": 7
   }
 ]
