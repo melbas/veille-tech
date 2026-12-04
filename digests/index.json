@@ -199,5 +199,10 @@
     "date": "2026-12-03",
     "headline": "WireGuard v2 post-quantique annoncé — la NSA pousse la PQC immédiate (melvpn concerné)",
     "count": 7
+  },
+  {
+    "date": "2026-12-04",
+    "headline": "cross-spawn & DOMPurify : deux fails sanitization npm — tes stacks sont propres",
+    "count": 7
   }
 ]
