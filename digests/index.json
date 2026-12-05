@@ -204,5 +204,10 @@
     "date": "2026-12-04",
     "headline": "cross-spawn & DOMPurify : deux fails sanitization npm — tes stacks sont propres",
     "count": 7
+  },
+  {
+    "date": "2026-12-05",
+    "headline": "npm tar CVE-2026-140229 + saga crypto NSA (ECC/Curve25519)",
+    "count": 6
   }
 ]
