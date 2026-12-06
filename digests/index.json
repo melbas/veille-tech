@@ -209,5 +209,10 @@
     "date": "2026-12-05",
     "headline": "npm tar CVE-2026-140229 + saga crypto NSA (ECC/Curve25519)",
     "count": 6
+  },
+  {
+    "date": "2026-12-06",
+    "headline": "Backdoor Tailscale sur CPE 5G reconditionnés + confirmation officielle crypto IA",
+    "count": 6
   }
 ]
