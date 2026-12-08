@@ -219,5 +219,10 @@
     "date": "2026-12-07",
     "headline": "Mirage : un VLM+OCR de 22 Mo — piste edge événementiel",
     "count": 7
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "MAJ P-256 : la filière se mobilise · CVE-2026-143532 hijack TCP Linux",
+    "count": 10
   }
 ]
