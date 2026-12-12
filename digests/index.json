@@ -234,5 +234,10 @@
     "date": "2026-12-11",
     "headline": "orjson critique non patché · Cloudflare retire 1.1.1.1 de Belgique · Grafana open-weight o",
     "count": 8
+  },
+  {
+    "date": "2026-12-12",
+    "headline": "GPT-6.3 Astra, lettre cryptographes, GitLab prompt injection",
+    "count": 8
   }
 ]
