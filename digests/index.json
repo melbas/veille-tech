@@ -239,5 +239,10 @@
     "date": "2026-12-12",
     "headline": "GPT-6.3 Astra, lettre cryptographes, GitLab prompt injection",
     "count": 8
+  },
+  {
+    "date": "2026-12-13",
+    "headline": "Search smuggling : les agents trichent dans leurs recherches web",
+    "count": 3
   }
 ]
