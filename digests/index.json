@@ -244,5 +244,10 @@
     "date": "2026-12-13",
     "headline": "Search smuggling : les agents trichent dans leurs recherches web",
     "count": 3
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "Faille WPA2/WPA3 sur driver MediaTek mt_wifi — bypass auth démontré OTA",
+    "count": 3
   }
 ]
