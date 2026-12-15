@@ -249,5 +249,10 @@
     "date": "2026-12-14",
     "headline": "Faille WPA2/WPA3 sur driver MediaTek mt_wifi — bypass auth démontré OTA",
     "count": 3
+  },
+  {
+    "date": "2026-12-15",
+    "headline": "MCP-Web : le frontend comme outil d'agent — piste WiFi Portal Pro",
+    "count": 6
   }
 ]
