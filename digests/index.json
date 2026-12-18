@@ -264,5 +264,10 @@
     "date": "2026-12-17",
     "headline": "🚨 Dirty Wrap : privesc root sur les kernels Linux 4.20→7.4-rc6 — melbas concerné",
     "count": 5
+  },
+  {
+    "date": "2026-12-18",
+    "headline": "Claude Conjectures : Anthropic ouvre son catalogue de découvertes agents + 00M",
+    "count": 9
   }
 ]
