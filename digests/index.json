@@ -299,5 +299,10 @@
     "date": "2026-12-24",
     "headline": "Dirty Wrap sur ce serveur + RuView : présence par WiFi sans caméra",
     "count": 8
+  },
+  {
+    "date": "2026-12-25",
+    "headline": "Backdoor anacron Debian vérifiée — nos serveurs sains",
+    "count": 7
   }
 ]
