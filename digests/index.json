@@ -304,5 +304,10 @@
     "date": "2026-12-25",
     "headline": "Backdoor anacron Debian vérifiée — nos serveurs sains",
     "count": 7
+  },
+  {
+    "date": "2026-12-26",
+    "headline": "Supplicant WiFi écrit par agents : le pattern du lab testable",
+    "count": 6
   }
 ]
