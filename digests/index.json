@@ -309,5 +309,10 @@
     "date": "2026-12-26",
     "headline": "Supplicant WiFi écrit par agents : le pattern du lab testable",
     "count": 6
+  },
+  {
+    "date": "2026-12-27",
+    "headline": "Ramulus : agents de recherche de bout en bout — et le protocole Fabric",
+    "count": 4
   }
 ]
