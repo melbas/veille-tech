@@ -314,5 +314,10 @@
     "date": "2026-12-27",
     "headline": "Ramulus : agents de recherche de bout en bout — et le protocole Fabric",
     "count": 4
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "SHA-512 attaqué à 38/80 tours (pas de impact pratique) ; Nvidia : 6-9% de la capacité EUV ",
+    "count": 2
   }
 ]
