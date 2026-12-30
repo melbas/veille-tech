@@ -324,5 +324,10 @@
     "date": "2026-12-29",
     "headline": "OpenSSH 10.7 : vague record de fixes (IA crédité) + dépréciations SSH à venir ; rumeur Cla",
     "count": 4
+  },
+  {
+    "date": "2026-12-30",
+    "headline": "ConfusedTCP: corruption kernel Linux à distance en config par défaut (v3.6→v7.4)",
+    "count": 4
   }
 ]
