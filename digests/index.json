@@ -329,5 +329,10 @@
     "date": "2026-12-30",
     "headline": "ConfusedTCP: corruption kernel Linux à distance en config par défaut (v3.6→v7.4)",
     "count": 4
+  },
+  {
+    "date": "2026-12-31",
+    "headline": "Cursor plugins · ws 2 DoS high · Keycloak auth bypass critique · DECAF",
+    "count": 9
   }
 ]
