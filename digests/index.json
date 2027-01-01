@@ -334,5 +334,10 @@
     "date": "2026-12-31",
     "headline": "Cursor plugins · ws 2 DoS high · Keycloak auth bypass critique · DECAF",
     "count": 9
+  },
+  {
+    "date": "2027-01-01",
+    "headline": "Shannon (pentest IA), River-1-Base 2.66T, vLLM-Router agent-aware, Hatchet, low-cost model",
+    "count": 11
   }
 ]
