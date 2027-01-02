@@ -339,5 +339,10 @@
     "date": "2027-01-01",
     "headline": "Shannon (pentest IA), River-1-Base 2.66T, vLLM-Router agent-aware, Hatchet, low-cost model",
     "count": 11
+  },
+  {
+    "date": "2027-01-02",
+    "headline": "SkillEvaluator (audit de skills IA), langflow IDOR high, motty desktop, MXFP4-BP211",
+    "count": 8
   }
 ]
